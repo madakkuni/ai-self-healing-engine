@@ -82,11 +82,32 @@ Complete Workflow
 
 Architecture Diagram
 
+
 * * *
 
 Project Structure
 
-ai-self-healing-engine│├── logs/│ └── sample_logs.txt│├── src/│ ├── scheduler.py│ ├── log_reader.py│ ├── correlation_engine.py│ ├── fingerprint_engine.py│ ├── rca_engine.py│ ├── incident_creator.py│ ├── service_validator.py│ ├── self_healing.py│ ├── escalation_engine.py│├── config/│ └── config.yaml│├── requirements.txt├── README.md
+ai-self-healing-engine
+│
+├── logs/
+│   └── sample_logs.txt
+│
+├── src/
+│   ├── scheduler.py
+│   ├── log_reader.py
+│   ├── correlation_engine.py
+│   ├── fingerprint_engine.py
+│   ├── rca_engine.py
+│   ├── incident_creator.py
+│   ├── service_validator.py
+│   ├── self_healing.py
+│   ├── escalation_engine.py
+│
+├── config/
+│   └── config.yaml
+│
+├── requirements.txt
+├── README.md
 
 * * *
 
